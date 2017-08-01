@@ -3,10 +3,10 @@ Welcome to the TestAutomationDemo wiki!
 1.	Install Android Studio. We need Android/sdk/tools/bin/uiautomatorviewer from here to get app elements by (ID, class..)
 2.	Setup Appium
 `
-> brew install node // get node.js
-> npm install –g appium // get appium
-> npm install wd // get appium client
-> appium $ // start appium
+*  brew install node // get node.js
+*  npm install –g appium // get appium
+*  npm install wd // get appium client
+*  appium $ // start appium
 `
 3.	Set ANDROID_HOME environment
 `
