@@ -2,18 +2,18 @@ Welcome to the TestAutomationDemo wiki!
 
 1.	Install Android Studio. We need Android/sdk/tools/bin/uiautomatorviewer from here to get app elements by (ID, class..)
 2.	Setup Appium
-`
+
 *  brew install node // get node.js
 *  npm install –g appium // get appium
 *  npm install wd // get appium client
 *  appium $ // start appium
-`
+
 3.	Set ANDROID_HOME environment
 `
-nano ~/.bash_profile 
-export ANDROID_HOME=/YOUR_PATH_TO/android-sdk
-export PATH=$ANDROID_HOME/platform-tools:$PATH
-export PATH=$ANDROID_HOME/tools:$PATH
+* nano ~/.bash_profile 
+* export ANDROID_HOME=/YOUR_PATH_TO/android-sdk
+* export PATH=$ANDROID_HOME/platform-tools:$PATH
+* export PATH=$ANDROID_HOME/tools:$PATH
 `
 4.	Create new Java project. I use IntelliJ IDEA as editor.
 5.	Import all dependencies. You can see dependencies on pom.xml file. Make sure that “Import Maven projects automatically” checkbox is selected in Preferences/Build, Execution, Deployment/Build Tools/Maven/Importing.
